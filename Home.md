@@ -1,1 +1,71 @@
-[Stakeholder Register](https://github.com/huangxiaoxin1234/Revision/blob/main/Stakeholder%20Register.html)
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome file</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h1 id="stakeholder-register-zyu">Stakeholder Register ZYU</h1>
+<p>This is a complete stakeholder register for our project.This template has been designed by Group(34)</p>
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Role</th>
+<th>Power</th>
+<th>Interest</th>
+<th>Requirements</th>
+<th>Communication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mark</td>
+<td>Designer</td>
+<td>H</td>
+<td>L</td>
+<td>Responsible for solving technical problems in new product development, product approval and process approval in the development process, including quality improvement after mass production</td>
+<td>E-mail</td>
+</tr>
+<tr>
+<td>Colin</td>
+<td>Editor</td>
+<td>H</td>
+<td>L</td>
+<td>a program designed to perform such editorial functions as rearrangement or modification or deletion of data synonym.Responsible for the editorial aspects of publication,the person who determines the final content of a text.</td>
+<td>E-mai</td>
+</tr>
+<tr>
+<td>David</td>
+<td>Extension Personnel</td>
+<td>L</td>
+<td>H</td>
+<td>Formulate new product construction strategies and plans according to the brand, cooperate with advertising companies, create and develop brand product advertising, and be responsible for effective delivery, creativity, production and brand; Responsible for market research related to marketing promotion; Responsible for marketing statistical analysis, promotion and daily work, etc.</td>
+<td>Face-to-face communication</td>
+</tr>
+<tr>
+<td>Leslie</td>
+<td>Web Artist</td>
+<td>H</td>
+<td>L</td>
+<td>Responsible for website art design and creativity, web advertising and production of relevant thematic pictures</td>
+<td>Phone Call</td>
+</tr>
+<tr>
+<td>Tom</td>
+<td>Maintenance Staff</td>
+<td>L</td>
+<td>H</td>
+<td>In case of problems with the company’s entire network and equipment repair when necessary and understand equipment performance.</td>
+<td>E-mail</td>
+</tr>
+</tbody>
+</table></div>
+</body>
+
+</html>
