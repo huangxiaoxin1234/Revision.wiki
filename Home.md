@@ -1,3 +1,6 @@
+### Gantt chart  
+
+[Gantt chart ](https://ufile.io/ykfyrnla)<!DOCTYPE html>
 
 <head>
   <meta charset="utf-8">
@@ -85,8 +88,4 @@
 </div>
 </body>
 
-</html>
-
-### Gantt chart  
-
-[Gantt chart ](https://ufile.io/ykfyrnla)<!DOCTYPE html>
+</html> 
