@@ -1,3 +1,7 @@
+### Risk Register
+
+[Risk Register](https://github.com/huangxiaoxin1234/AgileProjects/wiki/Iteration-3-%7C-Week-6--Risk-register-Sample-Group34)
+
 ### Gantt chart  
 
 [Gantt chart ](https://ufile.io/ykfyrnla)<!DOCTYPE html>
