@@ -10,6 +10,73 @@
 
 [Gantt chart ](https://ufile.io/ykfyrnla)<!DOCTYPE html>
 
+
+### Resourse needs
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome file</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><p>This template has been designed by Group(34)</p>
+
+<table>
+<thead>
+<tr>
+<th>Deliverable ( Tasks Description)</th>
+<th></th>
+<th>Resource name</th>
+<th>Amount of resource required Cost in(hours) or (numble of items)</th>
+<th>cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tasks</td>
+<td>Description</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.0</td>
+<td>Planning-prepare meeting</td>
+<td>Team members meeting(workshop)</td>
+<td>6 hours</td>
+<td>6*30=180$</td>
+</tr>
+<tr>
+<td>2.0</td>
+<td>Design promotion</td>
+<td>Laptop,pad</td>
+<td>2 laptop,2pad</td>
+<td>2<em>500=1000$ 2</em>80=160$</td>
+</tr>
+<tr>
+<td>3.0</td>
+<td>Offline practice</td>
+<td>square</td>
+<td>1hour</td>
+<td>1*100=100$</td>
+</tr>
+<tr>
+<td>Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1440$NZ</td>
+</tr>
+</tbody>
+</table></div>
+</body>
+
+</html>
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
