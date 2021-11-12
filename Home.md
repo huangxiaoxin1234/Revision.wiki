@@ -147,19 +147,3 @@ User Acceptance Test Results template
 
 <!DOCTYPE html>
 <html>
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome file</title>
-  <link rel="stylesheet" href="https://stackedit.io/style.css" />
-</head>
-
-<body class="stackedit">
-  <div class="stackedit__html"><p><img src="https://i.loli.net/2021/09/24/odG3NWf6AYjManL.png" alt="2.png"><br>
-<img src="https://i.loli.net/2021/09/24/TQ5d42BlvRF8gYV.png" alt="1.png"><br>
-<img src="https://i.loli.net/2021/09/24/G7WaKRtUi8NYJXg.jpg" alt="3.jpg"></p>
-</div>
-</body>
-
-</html> 
