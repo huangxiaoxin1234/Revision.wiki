@@ -147,3 +147,22 @@ User Acceptance Test Results template
 
 <!DOCTYPE html>
 <html>
+
+<!DOCTYPE html>
+<html>
+
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome file</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><p><img src="https://s3.bmp.ovh/imgs/2021/11/e3d2a5ec330e413a.png" alt=""><br>
+<img src="https://s3.bmp.ovh/imgs/2021/11/dd6076bd44325827.png" alt=""><img src="https://s3.bmp.ovh/imgs/2021/11/575a83dea47ca42a.png" alt=""></p>
+</div>
+</body>
+
+</html>
