@@ -10,6 +10,71 @@
 
 [Gantt chart ](https://ufile.io/ykfyrnla)<!DOCTYPE html>
 
+### Resource Requirement Lis
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome file</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html">
+<table>
+<thead>
+<tr>
+<th>*<em>Deliverable</em></th>
+<th></th>
+<th>Resource name</th>
+<th>Amount of resource required in (hours) or (number of items)</th>
+<th>cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tasks</td>
+<td>Description</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.0 planning (phase)1.1kicj off meeting (task)2.2comsultation with</td>
+<td>Planning – prepare meetingPirint flyers</td>
+<td>Team members meeting (workshop)</td>
+<td>6 hours</td>
+<td>6x30<span class="katex--inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>180</mn></mrow><annotation encoding="application/x-tex">= 180</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.36687em; vertical-align: 0em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right: 0.277778em;"></span></span><span class="base"><span class="strut" style="height: 0.64444em; vertical-align: 0em;"></span><span class="mord">180</span></span></span></span></span></td>
+</tr>
+<tr>
+<td>2.0design and deveplopment2.1design logo 2.2design websible2.3 personalized</td>
+<td>Design promotionA noticeable logo</td>
+<td>Laptop,pad</td>
+<td>2 laptops ,2pad</td>
+<td>2x500$ = 1000$ 2x80$ = 160$</td>
+</tr>
+<tr>
+<td>3.0 testing (phase)3.1user testing3.2 unit testing</td>
+<td>Offline practice</td>
+<td>square</td>
+<td>1 hours</td>
+<td>1X100$ =100$</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1440 $ NZ</td>
+</tr>
+</tbody>
+</table></div>
+</body>
+
+</html>
+
 </head>
 
 <body class="stackedit">
