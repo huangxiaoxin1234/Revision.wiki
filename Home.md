@@ -15,6 +15,8 @@ User Acceptance Test Results template
 ### Gantt chart  
 
 [Gantt chart ](https://github.com/huangxiaoxin1234/Revision/blob/main/Agile%20Gantt%20chart%20(2).xlsx)<!DOCTYPE html>
+### Timups
+[Timups](https://huangxiaoxin1234.github.io/website/)
 
 ### Resource Requirement Lis
 <!DOCTYPE html>
